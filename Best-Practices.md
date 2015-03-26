@@ -5,7 +5,7 @@ Folder structure is meant to give a predictable structure to your project. By pl
 
 #### Directory root/
 - images/  
-  - sub-folders for images ("portfolio" in this case) >>
+  - subfolder/ ("portfolio/" in this case)
   - img1.png
   - img2.png
 - styles/
