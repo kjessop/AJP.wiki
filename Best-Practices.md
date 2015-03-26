@@ -1,11 +1,9 @@
-Welcome to the AJP wiki!
-
 I figured I would take some time here to talk about Best Practices when coding. I will attempt to give a real reason for each point mentioned here so as to give real application to why we do things.
 
 #Directory Structure
 Folder structure is meant to give a predictable structure to your project. By placing your files in a predictable way you enable yourself and others to understand your workflow and logic for each file. In the absence of a framework (such as our situation here) there is an established, common structure that will help give a readable flow to your project.
 
-#### Directory root >> 
+#### Directory root/
 - images/  
   - sub-folders for images ("portfolio" in this case) >>
   - img1.png
